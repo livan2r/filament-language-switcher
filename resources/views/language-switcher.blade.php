@@ -58,7 +58,7 @@ if(!function_exists('try_svg')) {
                     <span class="filament-dropdown-list-item-label truncate text-start flex justify-content-start gap-3">
                        <div
                             @class([
-                                'w-6 h-4'
+                                'w-6 h-4 bg-cover bg-center'
                             ])
                             style="background-image: url('https://cdn.jsdelivr.net/gh/hampusborgos/country-flags@main/svg/{{$language['flag']}}.svg')"
                         >
